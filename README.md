@@ -4,6 +4,10 @@
 
 Khana Desktop is designed to help real estate offices manage property listings and photographs locally, even when internet connectivity is unreliable.
 
+## Interface preview
+
+![Khana desktop interface](./2.png)
+
 ## Project highlights
 
 - Offline property management and local image storage
